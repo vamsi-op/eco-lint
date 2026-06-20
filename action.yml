@@ -1,0 +1,43 @@
+name: 'Eco-Footprint Linter'
+description: '🌱 Analyze project files for eco-friendly improvements with CO₂ impact estimates'
+author: 'vamsi-op'
+
+branding:
+  icon: 'leaf'
+  color: 'green'
+
+inputs:
+  path:
+    description: 'Path to analyze (directory or file)'
+    required: false
+    default: '.'
+  severity:
+    description: 'Minimum severity to report: error | warn | info'
+    required: false
+    default: 'warn'
+  format:
+    description: 'Output format: cli | github | json | html'
+    required: false
+    default: 'github'
+  output:
+    description: 'Write report to this file (optional)'
+    required: false
+    default: ''
+  fail-on:
+    description: 'Exit with non-zero code when findings at this severity exist: error | warn | info | never'
+    required: false
+    default: 'error'
+
+outputs:
+  eco_grade:
+    description: 'Eco score grade: A | B | C | D | F'
+  eco_score:
+    description: 'Numeric eco score: 0–100'
+  findings_count:
+    description: 'Total number of findings'
+  errors_count:
+    description: 'Number of error-severity findings'
+
+runs:
+  using: 'node20'
+  main: 'dist/cli.js'

@@ -1,0 +1,17 @@
+{
+  "extends": "eco-lint:recommended",
+  "rules": {
+    "ci/no-cache": "error",
+    "docker/large-base-image": "warn",
+    "docker/no-multi-stage": "warn",
+    "ci/large-runner": "info"
+  },
+  "ignore": [
+    "node_modules/**",
+    "dist/**",
+    "build/**",
+    "vendor/**",
+    "*.min.js"
+  ],
+  "reportDir": ".eco-lint"
+}

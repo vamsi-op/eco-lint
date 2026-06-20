@@ -1,0 +1,18 @@
+{
+  "name": "bad-project",
+  "version": "1.0.0",
+  "dependencies": {
+    "moment": "^2.29.4",
+    "lodash": "^4.17.21",
+    "request": "^2.88.2",
+    "express": "^4.18.2",
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "scripts": {
+    "build": "npm install && tsc",
+    "test": "jest"
+  }
+}
